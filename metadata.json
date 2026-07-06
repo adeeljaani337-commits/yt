@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Champions Ultimate",
+  "description": "An immersive, broadcast-quality 3D cricket simulation featuring realistic batting/bowling mechanics, DRS, professional scoreboard overlays, day/night cycles, dynamic stadium atmospheres, and Pakistani television-style Urdu commentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
